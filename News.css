@@ -1,0 +1,11 @@
+
+.logo img{
+    margin: 20px;
+    margin-right: 20px;
+    width: 250px;
+    height: 40px;
+}
+.carousel-inner img{
+    width: 100%;
+    height: 400px;
+}
